@@ -1,0 +1,19 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "learning Backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "bun run index.js"
+  },
+  "keywords": [
+    "node",
+    "bun"
+  ],
+  "author": "Yash Jhanwar",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1"
+  }
+}
